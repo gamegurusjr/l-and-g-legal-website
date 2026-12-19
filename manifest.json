@@ -4,7 +4,7 @@
   "description": "Straightforward legal work from people who live here too. Serving Ile des Chenes and surrounding communities.",
   "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#efe9dc",
+  "background_color": "#ffffff",
   "theme_color": "#004953",
   "orientation": "portrait-primary",
   "icons": [
